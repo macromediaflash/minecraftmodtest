@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:moonstone",
+  "display_name": "Moonstone",
+  "texture": "textures/blocks/moonstone.png",
+  "properties": {
+    "hardness": 1.8,
+    "mining_speed": 4,
+    "breakable_with_hands": false,
+    "required_tool": "pickaxe",
+    "sound": "stone"
+  },
+  "model": {
+    "type": "cube"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blockcloud:glow_crystal",
+  "display_name": "Glow Crystal",
+  "texture": "textures/blocks/glow_crystal.png",
+  "properties": {
+    "hardness": 3.0,
+    "mining_speed": 3,
+    "breakable_with_hands": false,
+    "required_tool": "pickaxe",
+    "sound": "amethyst_cluster",
+    "light_level": 12
+  },
+  "model": {
+    "type": "cube"
+  }
+}
