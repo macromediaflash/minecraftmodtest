@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:infdev_gravel",
+  "display_name": "Infdev Gravel",
+  "texture": "textures/blocks/gravel.png",
+  "properties": {
+    "hardness": 0.6,
+    "required_tool": "shovel",
+    "sound": "gravel",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

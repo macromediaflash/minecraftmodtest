@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:infdev_coal_ore",
+  "display_name": "Infdev Coal Ore",
+  "texture": "textures/blocks/coal_ore.png",
+  "properties": {
+    "hardness": 1.5,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:infdev_stone",
+  "display_name": "Infdev Stone",
+  "texture": "textures/blocks/stone.png",
+  "properties": {
+    "hardness": 1.5,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

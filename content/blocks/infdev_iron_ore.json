@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:infdev_iron_ore",
+  "display_name": "Infdev Iron Ore",
+  "texture": "textures/blocks/iron_ore.png",
+  "properties": {
+    "hardness": 1.5,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "blockcloud:infdev_grass",
+  "display_name": "Infdev Grass",
+  "textures": {
+    "up": "textures/blocks/grass_top.png",
+    "down": "textures/blocks/dirt.png",
+    "north": "textures/blocks/dirt.png",
+    "south": "textures/blocks/dirt.png",
+    "east": "textures/blocks/dirt.png",
+    "west": "textures/blocks/dirt.png"
+  },
+  "properties": {
+    "hardness": 0.6,
+    "required_tool": "shovel",
+    "sound": "grass",
+    "light_level": 0,
+    "breakable_with_hands": true
+  },
+  "model": {
+    "type": "cube"
+  }
+}

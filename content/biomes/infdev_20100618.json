@@ -1,0 +1,32 @@
+{
+  "id": "blockcloud:infdev_20100618",
+  "display_name": "Infdev 20100618",
+  "base": "minecraft:plains",
+  "visuals": {
+    "sky_color": "#78A7FF",
+    "fog_color": "#C0D8FF",
+    "water_color": "#3F76E4",
+    "water_fog_color": "#050533",
+    "grass_color": "#7FB238",
+    "foliage_color": "#59AE30"
+  },
+  "weather": {
+    "has_precipitation": true,
+    "temperature": 0.8,
+    "downfall": 0.4
+  },
+  "terrain": {
+    "surface_block": "blockcloud:infdev_grass",
+    "subsurface_block": "blockcloud:infdev_dirt",
+    "underwater_block": "blockcloud:infdev_gravel"
+  },
+  "vegetation": {
+    "remove": [
+      "minecraft:patch_grass_plain",
+      "minecraft:trees_plains"
+    ]
+  },
+  "placement": {
+    "only": true
+  }
+}

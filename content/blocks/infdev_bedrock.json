@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:infdev_bedrock",
+  "display_name": "Infdev Bedrock",
+  "texture": "textures/blocks/bedrock.png",
+  "properties": {
+    "hardness": -1,
+    "required_tool": "none",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}
