@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_glass",
+  "display_name": "Classic Glass",
+  "texture": "textures/blocks/classic_glass.png",
+  "properties": {
+    "hardness": 0.3,
+    "required_tool": "none",
+    "sound": "glass",
+    "light_level": 0,
+    "breakable_with_hands": true
+  },
+  "model": {
+    "type": "cube"
+  }
+}

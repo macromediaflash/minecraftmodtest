@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_mob_spawner",
+  "display_name": "Classic Mob Spawner",
+  "texture": "textures/blocks/classic_mob_spawner.png",
+  "properties": {
+    "hardness": 5.0,
+    "required_tool": "pickaxe",
+    "sound": "metal",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

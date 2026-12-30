@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_bookshelf",
+  "display_name": "Classic Bookshelf",
+  "texture": "textures/blocks/classic_bookshelf.png",
+  "properties": {
+    "hardness": 1.5,
+    "required_tool": "axe",
+    "sound": "wood",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

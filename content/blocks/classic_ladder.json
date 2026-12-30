@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_ladder",
+  "display_name": "Classic Ladder",
+  "texture": "textures/blocks/classic_ladder.png",
+  "properties": {
+    "hardness": 0.4,
+    "required_tool": "axe",
+    "sound": "wood",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

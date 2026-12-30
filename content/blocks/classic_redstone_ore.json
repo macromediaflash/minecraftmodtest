@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_redstone_ore",
+  "display_name": "Classic Redstone Ore",
+  "texture": "textures/blocks/classic_redstone_ore.png",
+  "properties": {
+    "hardness": 3.0,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

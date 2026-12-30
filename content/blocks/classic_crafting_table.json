@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_crafting_table",
+  "display_name": "Classic Crafting Table",
+  "texture": "textures/blocks/classic_crafting_table.png",
+  "properties": {
+    "hardness": 2.5,
+    "required_tool": "axe",
+    "sound": "wood",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

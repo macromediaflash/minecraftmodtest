@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_soul_sand",
+  "display_name": "Classic Soul Sand",
+  "texture": "textures/blocks/classic_soul_sand.png",
+  "properties": {
+    "hardness": 0.5,
+    "required_tool": "shovel",
+    "sound": "sand",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

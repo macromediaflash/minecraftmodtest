@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_dispenser",
+  "display_name": "Classic Dispenser",
+  "texture": "textures/blocks/classic_dispenser.png",
+  "properties": {
+    "hardness": 3.5,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

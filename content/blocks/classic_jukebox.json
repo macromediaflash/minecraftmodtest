@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_jukebox",
+  "display_name": "Classic Jukebox",
+  "texture": "textures/blocks/classic_jukebox.png",
+  "properties": {
+    "hardness": 2.0,
+    "required_tool": "axe",
+    "sound": "wood",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

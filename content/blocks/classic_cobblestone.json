@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_cobblestone",
+  "display_name": "Classic Cobblestone",
+  "texture": "textures/blocks/classic_cobblestone.png",
+  "properties": {
+    "hardness": 2.0,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

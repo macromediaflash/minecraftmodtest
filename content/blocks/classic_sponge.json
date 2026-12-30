@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_sponge",
+  "display_name": "Classic Sponge",
+  "texture": "textures/blocks/classic_sponge.png",
+  "properties": {
+    "hardness": 0.6,
+    "required_tool": "hoe",
+    "sound": "cloth",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

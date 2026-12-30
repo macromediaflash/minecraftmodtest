@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_cobweb",
+  "display_name": "Classic Cobweb",
+  "texture": "textures/blocks/classic_cobweb.png",
+  "properties": {
+    "hardness": 4.0,
+    "required_tool": "none",
+    "sound": "cloth",
+    "light_level": 0,
+    "breakable_with_hands": true
+  },
+  "model": {
+    "type": "cross"
+  }
+}

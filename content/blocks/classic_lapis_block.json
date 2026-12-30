@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_lapis_block",
+  "display_name": "Classic Lapis Block",
+  "texture": "textures/blocks/classic_lapis_block.png",
+  "properties": {
+    "hardness": 3.0,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

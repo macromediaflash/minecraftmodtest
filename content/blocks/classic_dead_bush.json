@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_dead_bush",
+  "display_name": "Classic Dead Bush",
+  "texture": "textures/blocks/classic_dead_bush.png",
+  "properties": {
+    "hardness": 0.0,
+    "required_tool": "none",
+    "sound": "grass",
+    "light_level": 0,
+    "breakable_with_hands": true
+  },
+  "model": {
+    "type": "cross"
+  }
+}

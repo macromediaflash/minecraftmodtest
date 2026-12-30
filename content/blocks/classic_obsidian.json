@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_obsidian",
+  "display_name": "Classic Obsidian",
+  "texture": "textures/blocks/classic_obsidian.png",
+  "properties": {
+    "hardness": 50.0,
+    "required_tool": "pickaxe",
+    "sound": "stone",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

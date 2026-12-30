@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_diamond_block",
+  "display_name": "Classic Diamond Block",
+  "texture": "textures/blocks/classic_diamond_block.png",
+  "properties": {
+    "hardness": 5.0,
+    "required_tool": "pickaxe",
+    "sound": "metal",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}

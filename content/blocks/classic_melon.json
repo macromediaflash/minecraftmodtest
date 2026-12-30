@@ -1,0 +1,15 @@
+{
+  "id": "blockcloud:classic_melon",
+  "display_name": "Classic Melon",
+  "texture": "textures/blocks/classic_melon.png",
+  "properties": {
+    "hardness": 1.0,
+    "required_tool": "axe",
+    "sound": "wood",
+    "light_level": 0,
+    "breakable_with_hands": false
+  },
+  "model": {
+    "type": "cube"
+  }
+}
