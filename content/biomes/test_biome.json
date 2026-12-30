@@ -8,5 +8,4 @@
   "vegetation": { "add": ["minecraft:forest_flowers"] },
   "mobs": { "creature": [ { "type": "minecraft:sheep", "count": 4, "weight": 10 } ] },
   "placement": { "only": true },
-  "placement": { "replaces": "minecraft:plains", "share": 1.0 }
 }
