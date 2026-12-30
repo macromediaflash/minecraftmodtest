@@ -1,0 +1,103 @@
+{
+  "id": "blockcloud:fake_diamond_ore",
+  "display_name": "Diamond Ore?",
+  "texture": {
+    "type": "animated",
+    "frames": [
+      "textures/blocks/fake_diamond_ore.png",
+      "textures/blocks/fake_diamond_ore_torn.png",
+      "textures/blocks/fake_diamond_ore.png",
+      "textures/blocks/fake_diamond_ore_torn.png"
+    ],
+    "frametimes": [
+      200,
+      2,
+      6,
+      2
+    ]
+  },
+  "mix": 4,
+  "properties": {
+    "hardness": 1.5,
+    "sound": "stone"
+  },
+  "model": {
+    "type": "cube"
+  },
+  "random_drops": {
+    "items": [
+      "minecraft:apple",
+      "minecraft:golden_apple",
+      "minecraft:stick",
+      "minecraft:bowl",
+      "minecraft:flint",
+      "minecraft:feather",
+      "minecraft:string",
+      "minecraft:leather",
+      "minecraft:bone",
+      "minecraft:sugar",
+      "minecraft:egg",
+      "minecraft:paper",
+      "minecraft:book",
+      "minecraft:clay_ball",
+      "minecraft:brick",
+      "minecraft:snowball",
+      "minecraft:slime_ball",
+      "minecraft:gunpowder",
+      "minecraft:redstone",
+      "minecraft:glowstone_dust",
+      "minecraft:coal",
+      "minecraft:charcoal",
+      "minecraft:iron_ingot",
+      "minecraft:gold_ingot",
+      "minecraft:diamond",
+      "minecraft:wheat",
+      "minecraft:wheat_seeds",
+      "minecraft:bread",
+      "minecraft:porkchop",
+      "minecraft:cooked_porkchop",
+      "minecraft:cod",
+      "minecraft:cooked_cod",
+      "minecraft:cake",
+      "minecraft:cookie",
+      "minecraft:melon_slice",
+      "minecraft:rotten_flesh",
+      "minecraft:ender_pearl",
+      "minecraft:blaze_rod",
+      "minecraft:compass",
+      "minecraft:clock",
+      "minecraft:bucket",
+      "minecraft:saddle",
+      "minecraft:minecart",
+      "minecraft:oak_boat",
+      "minecraft:painting",
+      "minecraft:fishing_rod",
+      "minecraft:shears",
+      "minecraft:bow",
+      "minecraft:arrow",
+      "minecraft:flint_and_steel",
+      "minecraft:wooden_sword",
+      "minecraft:stone_pickaxe",
+      "minecraft:iron_sword",
+      "minecraft:iron_shovel",
+      "minecraft:golden_axe",
+      "minecraft:diamond_hoe",
+      "minecraft:leather_boots",
+      "minecraft:chainmail_chestplate",
+      "minecraft:iron_helmet",
+      "minecraft:golden_helmet",
+      "minecraft:music_disc_13",
+      "minecraft:music_disc_cat"
+    ],
+    "glitch_chance": 0.3
+  },
+  "generation": [
+    {
+      "type": "ore",
+      "size": 3,
+      "count": 4,
+      "min_y": -60,
+      "max_y": 24
+    }
+  ]
+}
