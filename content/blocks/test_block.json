@@ -1,0 +1,7 @@
+{
+  "id": "blockcloud:test_block",
+  "display_name": "Test Block",
+  "texture": { "frames": ["textures/test_1.png", "textures/test_2.png", "textures/test_3.png"], "frametime": 10 },
+  "properties": { "hardness": 1.0, "sound": "wood", "light_level": 12 },
+  "model": { "type": "cube" }
+}
